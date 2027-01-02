@@ -175,7 +175,6 @@ A Enraged Wildkin|QID|4861|M|52.14,30.43|Z|1452; Winterspring|N|From Jaron Stone
 A Are We There, Yeti?|QID|977|M|60.88,37.62|Z|1452; Winterspring|N|From Umi Rumplesnicker.|LVL|52|PRE|3783|
 h Everlook|QID|977|Z|1452; Winterspring|N|Set your hearthstone in Everlook.|
 F Talrendis Point|QID|977|M|62.33,36.61|Z|1452; Winterspring|N|Fly to Azshara.|
-A Poisoned Water|QID|6804|M|79.26,73.73|Z|1447; Azshara|N|From Duke Hydraxis.|LVL|55|
 A Stormers and Rumblers|QID|6805|M|79.26,73.73|Z|1447; Azshara|N|From Duke Hydraxis.|LVL|55|
 H Everlook|QID|977|M|PLAYER|Z|1447; Azshara|N|Hearth back to Everlook.|
 C Are We There, Yeti?|QID|977|M|67.71,41.74|Z|1452; Winterspring|S|N|Kill Yetis until you get the Pristine Yeti Horns.|
@@ -377,7 +376,6 @@ A The Eastern Plagues|QID|6185|M|43.61,84.50|Z|1422; Western Plaguelands|N|From 
 F Light's Hope Chapel|QID|5246|M|42.93,85.06|Z|1422; Western Plaguelands|N|Fly to Eastern Plaguelands.|
 T Fragments of the Past|QID|5246|M|46.50,16.02|Z|1423; Eastern Plaguelands|N|To Aurora Skycaller. The follow-up will be out of scope for this guide. The chain continues in Feralas, back to Eastern Plaguelands, to winterspring and then Darnassus. Grab it if you would like, you will probably manage to complete it eventually between Dire Maul and Strat runs.|
 
-C Poisoned Water|QID|6804|M|63,80|Z|1423; Eastern Plaguelands|QO|1|N|Use the Aspect of Neptulon on the various plagued water elementals and loot their Discordant Bracers.|U|17310|
 C Rutger|QID|6185|M|24.28,68.14|Z|1423; Eastern Plaguelands|QO|1|NC|N|Loot Rutgers SI:7 Insignia.|
 C Turyen|QID|6185|M|24.27,63.65|Z|1423; Eastern Plaguelands|QO|3|NC|N|Loot Turyens SI:7 Insignia.|
 C Fredo|QID|6185|M|22.78,63.73|Z|1423; Eastern Plaguelands|QO|2|NC|N|Loot Fredos SI:7 Insignia.|
@@ -387,9 +385,9 @@ R Western Plaguelands|QID|6185|M|7.99,61.61|Z|1423; Eastern Plaguelands|N|Make y
 T The Eastern Plagues|QID|6185|M|43.62,84.50|Z|1422; Western Plaguelands|N|To Flint Shadowmore.|
 A The Blightcaller Cometh|QID|6186|M|43.62,84.50|Z|1422; Western Plaguelands|N|From Flint Shadowmore.|LVL|56|PRE|6185|
 
-F Menethil Harbor|ACTIVE|6804^6805|M|42.93,85.06|Z|1422; Western Plaguelands|N|Fly to Menethil Harbor. Do NOT Hearth!|
-b Darkshore|ACTIVE|6804^6805|M|4.59,57.13|Z|1437; Wetlands|N|Take the boat to Darkshore.|
-F Talrendis Point|ACTIVE|6804^6805|M|36.34,45.58|Z|1439; Darkshore|N|Fly to Azshara.|
+F Menethil Harbor|ACTIVE|6805|M|42.93,85.06|Z|1422; Western Plaguelands|N|Fly to Menethil Harbor. Do NOT Hearth!|
+b Darkshore|ACTIVE|6805|M|4.59,57.13|Z|1437; Wetlands|N|Take the boat to Darkshore.|
+F Talrendis Point|ACTIVE|6805|M|36.34,45.58|Z|1439; Darkshore|N|Fly to Azshara.|
 C The Demon Hunter|QID|2744|M|60.82,66.35|Z|1447; Azshara|CHAT|N|Speak with Loramus Thalipedes.|
 T The Demon Hunter|QID|2744|M|60.82,66.35|Z|1447; Azshara|N|To Loramus Thalipedes.|
 A Loramus|QID|3141|M|60.82,66.35|Z|1447; Azshara|N|From Loramus Thalipedes.|LVL|45|PRE|2744|
@@ -412,9 +410,8 @@ C Azsharite|QID|3602|M|45.7,69.5;51.82,76.63;53.54,74.45;55.39,73.87;53.80,78.88
 T Azsharite|QID|3602|M|60.82,66.35|Z|1447; Azshara|N|To Loramus Thalipedes.|
 A The Formation of Felbane|QID|3621|M|60.8,66.4|Z|1447; Azshara|N|From Loramus Thalipedes.|LVL|45|PRE|3602|
 
-T Poisoned Water|QID|6804|M|79.26,73.73|Z|1447; Azshara|N|To Duke Hydraxis.|
 T Stormers and Rumblers|QID|6805|M|79.26,73.73|Z|1447; Azshara|N|To Duke Hydraxis.|
-A Eye of the Emberseer|QID|6821|M|79.2,73.6|Z|1447; Azshara|N|From Duke Hydraxis.|LVL|55|PRE|6804&6805|
+A Eye of the Emberseer|QID|6821|M|79.2,73.6|Z|1447; Azshara|N|From Duke Hydraxis.|LVL|55|PRE|6805|
 H Ironforge|ACTIVE|6186|M|PLAYER|Z|1447; Azshara|N|Hearth back to Ironforge.|
 R Deeprun Tram|ACTIVE|6186|M|76.83,51.28|Z|1455; Ironforge|N|Goto Tinker Town and zone into the Deeprun Tram.|
 R Stormwind City|ACTIVE|6186|N|Take the tram ride and then run into Stormwind.|
